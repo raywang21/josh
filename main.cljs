@@ -5,12 +5,9 @@
 
 (defonce state (r/atom nil))
 
-(print 0 "Hello from main.cljs!")
-@state
-
-(defn app []
+(defn app1 []
   [:main
-   [:h1 "Hello111"]
+   [:h1 "Hello"]
    [:pre "State: " (pr-str @state)]
    [:button
     {:on-click #(swap! state update :counter inc)}

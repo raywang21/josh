@@ -32,7 +32,7 @@ You can configure this with the setting:
 
 ; Connecting ...
 ; Reading port file: file:///d%3A/RayWang250717/JavaProjects/OtherTry/josh/.nrepl-port ...
-; Using host:port localhost:53876 ...
+; Using host:port localhost:7888 ...
 ; Hooking up nREPL sessions ...
 ; Connected session: clj
 ; Evaluating code from settings: 'calva.autoEvaluateCode.onConnect.clj'
@@ -40,24 +40,28 @@ nil
 clj꞉user꞉> 
 ; Creating cljs repl session...
 ; Connecting cljs repl: ClojureScript nREPL Server...
-; Connected session: cljs
-; TIPS: You can choose which REPL to use (clj or cljs):
-;    *Calva: Toggle REPL connection*
-;    (There is a button in the status bar for this)
-; Evaluating code from settings: 'calva.autoEvaluateCode.onConnect.cljs'
-; "#error {:message \"Could not find namespace: cljs.repl.\", :data {:type :sci/error, :line 1, :column 1, :message \"Could not find namespace: cljs.repl.\", :sci.impl/callstack #object[cljs.core.Volatile {:val ({:line 1, :column 1, :ns #object[Rs user], :file nil, :sci.impl/f-meta nil} {:line 1, :column 1, :ns #object[Rs user], :file nil, :sci.impl/f-meta nil})}], :file nil}, :cause #object[Error Error: Could not find namespace: cljs.repl.]}"
-"Please see https://calva.io/output/#about-stdout-in-the-repl-window
-about why stdout printed to this file is prepended with `;` to be line comments."
-cljs꞉user꞉> 
+; Failed starting cljs repl
+(print "hello")
 nil
-cljs꞉main꞉> 
-nil
-cljs꞉main꞉> 
-; "#error {:message \"Invalid arity: 0\", :data {:type :sci/error, :line 1, :column 1, :message \"Invalid arity: 0\", :sci.impl/callstack #object[cljs.core.Volatile {:val ({:line 1, :column 1, :ns #object[Rs main], :file nil} {:line 1, :column 1, :ns #object[Rs main], :file nil})}], :file nil}, :cause #object[Error Error: Invalid arity: 0]}"
-cljs꞉main꞉> 
-{:counter 18}
-cljs꞉main꞉> 
-{:counter 18}
-cljs꞉main꞉> 
-{:counter 18}
-cljs꞉main꞉> 
+clj꞉user꞉> 
+(defn app []
+  [:main
+   [:h1 "Hello1"]
+   [:pre "State: " (pr-str @state)]
+   [:button
+    {:on-click #(swap! state update :counter inc)}
+    "Increment"]])
+; "#error {:message \"Could not resolve symbol: state\", :data {:type :sci/error, :line 4, :column 28, :message \"Could not resolve symbol: state\", :sci.impl/callstack #object[cljs.core.Volatile {:val ({:line 1, :column 1, :ns #object[Rs user], :file nil} {:line 1, :column 1, :ns #object[Rs user], :file nil, :sci.impl/f-meta {:ns #object[Rs clojure.core], :macro true, :sci/built-in true, :name defn, :arglists ([name doc-string? attr-map? [params*] prepost-map? body] [name doc-string? attr-map? ([params*] prepost-map? body) + attr-map?]), :doc \"Same as (def name (core/fn [params* ] exprs*)) or (def\\n    name (core/fn ([params* ] exprs*)+)) with any doc-string or attrs added\\n    to the var metadata. prepost-map defines a map with optional keys\\n    :pre and :post that contain collections of pre or post conditions.\"}} {:line 1, :column 1, :ns #object[Rs user], :file nil} {:sci.impl/fn {:macro nil, :fn-name app}, :ns #object[Rs user], :file nil} {:sci.impl/fn {:macro nil, :fn-name app}, :ns #object[Rs user], :file nil, :sci.impl/f-meta {:ns #object[Rs clojure.core], :macro true, :sci/built-in true, :name fn, :arglists ([& sigs]), :doc \"params => positional-params* , or positional-params* & next-param\\n  positional-param => binding-form\\n  next-param => binding-form\\n  name => symbol\\n\\n  Defines a function\"}} {:sci.impl/fn {:macro nil, :fn-name app}, :ns #object[Rs user], :file nil} {:line 4, :column 20, :ns #object[Rs user], :file nil} {:line 4, :column 20, :ns #object[Rs user], :file nil, :sci.impl/f-meta nil} {:line 4, :column 28, :ns #object[Rs user], :file nil} {:line 4, :column 28, :ns #object[Rs user], :file nil, :sci.impl/f-meta nil})}], :file nil, :phase \"analysis\"}, :cause #error {:message \"Could not resolve symbol: state\", :data {:type :sci/error, :line 1, :column 1, :file nil, :phase \"analysis\"}}}"
+clj꞉user꞉> 
+#'main/app
+clj꞉main꞉> 
+#'main/app1
+clj꞉main꞉> 
+#'main/app1
+clj꞉main꞉> 
+#object[reagent293]
+clj꞉main꞉> 
+#'main/app1
+clj꞉main꞉> 
+#object[reagent312]
+clj꞉main꞉> 

@@ -1,0 +1,9 @@
+{
+    "chat.mcp.serverSampling": {
+        "josh/.vscode/mcp.json: my-mcp-server-67a0804d": {
+            "allowedModels": [
+                "copilot/auto"
+            ]
+        }
+    }
+}

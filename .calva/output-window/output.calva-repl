@@ -40,28 +40,18 @@ nil
 clj꞉user꞉> 
 ; Creating cljs repl session...
 ; Connecting cljs repl: ClojureScript nREPL Server...
-; Failed starting cljs repl
-(print "hello")
-nil
-clj꞉user꞉> 
-(defn app []
-  [:main
-   [:h1 "Hello1"]
-   [:pre "State: " (pr-str @state)]
-   [:button
-    {:on-click #(swap! state update :counter inc)}
-    "Increment"]])
-; "#error {:message \"Could not resolve symbol: state\", :data {:type :sci/error, :line 4, :column 28, :message \"Could not resolve symbol: state\", :sci.impl/callstack #object[cljs.core.Volatile {:val ({:line 1, :column 1, :ns #object[Rs user], :file nil} {:line 1, :column 1, :ns #object[Rs user], :file nil, :sci.impl/f-meta {:ns #object[Rs clojure.core], :macro true, :sci/built-in true, :name defn, :arglists ([name doc-string? attr-map? [params*] prepost-map? body] [name doc-string? attr-map? ([params*] prepost-map? body) + attr-map?]), :doc \"Same as (def name (core/fn [params* ] exprs*)) or (def\\n    name (core/fn ([params* ] exprs*)+)) with any doc-string or attrs added\\n    to the var metadata. prepost-map defines a map with optional keys\\n    :pre and :post that contain collections of pre or post conditions.\"}} {:line 1, :column 1, :ns #object[Rs user], :file nil} {:sci.impl/fn {:macro nil, :fn-name app}, :ns #object[Rs user], :file nil} {:sci.impl/fn {:macro nil, :fn-name app}, :ns #object[Rs user], :file nil, :sci.impl/f-meta {:ns #object[Rs clojure.core], :macro true, :sci/built-in true, :name fn, :arglists ([& sigs]), :doc \"params => positional-params* , or positional-params* & next-param\\n  positional-param => binding-form\\n  next-param => binding-form\\n  name => symbol\\n\\n  Defines a function\"}} {:sci.impl/fn {:macro nil, :fn-name app}, :ns #object[Rs user], :file nil} {:line 4, :column 20, :ns #object[Rs user], :file nil} {:line 4, :column 20, :ns #object[Rs user], :file nil, :sci.impl/f-meta nil} {:line 4, :column 28, :ns #object[Rs user], :file nil} {:line 4, :column 28, :ns #object[Rs user], :file nil, :sci.impl/f-meta nil})}], :file nil, :phase \"analysis\"}, :cause #error {:message \"Could not resolve symbol: state\", :data {:type :sci/error, :line 1, :column 1, :file nil, :phase \"analysis\"}}}"
-clj꞉user꞉> 
-#'main/app
-clj꞉main꞉> 
-#'main/app1
-clj꞉main꞉> 
-#'main/app1
-clj꞉main꞉> 
-#object[reagent293]
-clj꞉main꞉> 
-#'main/app1
-clj꞉main꞉> 
-#object[reagent312]
-clj꞉main꞉> 
+; Connected session: cljs
+; TIPS: You can choose which REPL to use (clj or cljs):
+;    *Calva: Toggle REPL connection*
+;    (There is a button in the status bar for this)
+; Evaluating code from settings: 'calva.autoEvaluateCode.onConnect.cljs'
+; "#error {:message \"Could not find namespace: cljs.repl.\", :data {:type :sci/error, :line 1, :column 1, :message \"Could not find namespace: cljs.repl.\", :sci.impl/callstack #object[cljs.core.Volatile {:val ({:line 1, :column 1, :ns #object[Rs user], :file nil, :sci.impl/f-meta nil} {:line 1, :column 1, :ns #object[Rs user], :file nil, :sci.impl/f-meta nil})}], :file nil}, :cause #object[Error Error: Could not find namespace: cljs.repl.]}"
+"Please see https://calva.io/output/#about-stdout-in-the-repl-window
+about why stdout printed to this file is prepended with `;` to be line comments."
+cljs꞉user꞉> (js/global)
+; "#error {:message \"Function.prototype.apply was called on undefined, which is a undefined and not a function\", :data {:type :sci/error, :line 1, :column 1, :message \"Function.prototype.apply was called on undefined, which is a undefined and not a function\", :sci.impl/callstack #object[cljs.core.Volatile {:val ({:line 1, :column 1, :ns #object[Rs user], :file nil, :sci.impl/f-meta {:sci.impl.analyzer/static-access true}} {:line 1, :column 1, :ns #object[Rs user], :file nil, :sci.impl/f-meta {:sci.impl.analyzer/static-access true}})}], :file nil}, :cause #object[TypeError TypeError: Function.prototype.apply was called on undefined, which is a undefined and not a function]}"
+cljs꞉user꞉> (js/window)
+; "#error {:message \"Function.prototype.apply was called on #<Window>, which is an object and not a function\", :data {:type :sci/error, :line 1, :column 1, :message \"Function.prototype.apply was called on #<Window>, which is an object and not a function\", :sci.impl/callstack #object[cljs.core.Volatile {:val ({:line 1, :column 1, :ns #object[Rs user], :file nil, :sci.impl/f-meta {:sci.impl.analyzer/static-access true}} {:line 1, :column 1, :ns #object[Rs user], :file nil, :sci.impl/f-meta {:sci.impl.analyzer/static-access true}})}], :file nil}, :cause #object[TypeError TypeError: Function.prototype.apply was called on #<Window>, which is an object and not a function]}"
+cljs꞉user꞉> (+ 1 2)
+3
+cljs꞉user꞉> 

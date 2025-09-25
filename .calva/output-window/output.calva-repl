@@ -55,3 +55,6 @@ cljs꞉user꞉> (js/window)
 cljs꞉user꞉> (+ 1 2)
 3
 cljs꞉user꞉> 
+; nREPL connection failed: Error: read ECONNRESET
+; Failed connecting.
+; nREPL Connection was closed

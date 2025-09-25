@@ -1,21 +1,31 @@
 <!DOCTYPE html>
-<html lang="en-us">
-  <head>
-    <title>Scittle Example</title>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-capable" content="yes">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/concrete.css@3.0.0/concrete.min.css">
-    <script src="https://cdn.jsdelivr.net/npm/scittle@latest/dist/scittle.min.js" type="application/javascript"></script>
-    <script src="https://cdn.jsdelivr.net/npm/scittle@latest/dist/scittle.promesa.min.js" type="application/javascript"></script>
-    <script src="https://cdn.jsdelivr.net/npm/react@17.0.2/umd/react.production.min.js"></script>
-    <script src=" https://cdn.jsdelivr.net/npm/react-dom@17.0.2/umd/react-dom.production.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/scittle@latest/dist/scittle.reagent.min.js" type="application/javascript"></script>
-    <link rel="stylesheet" href="style.css">
-    <script type="application/x-scittle" src="main.cljs"></script>
-  </head>
-  <body>
-    <div id="app"><div class="loader"></div></div>
-  </body>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vite + Scittle REPL</title>
+  <!-- 你的 CSS 文件 -->
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div id="app"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/scittle@latest/dist/scittle.min.js" type="application/javascript"></script>
+  <script src="https://cdn.jsdelivr.net/npm/scittle@latest/dist/scittle.promesa.min.js" type="application/javascript"></script>
+  <script src="https://cdn.jsdelivr.net/npm/react@17.0.2/umd/react.production.min.js"></script>
+  <script src=" https://cdn.jsdelivr.net/npm/react-dom@17.0.2/umd/react-dom.production.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/scittle@latest/dist/scittle.reagent.min.js" type="application/javascript"></script>
+  
+  <!-- 3. 设置 nREPL WebSocket 端口并加载客户端 -->
+  <!-- 这个端口需要与 start-repl.js 脚本中的配置一致 -->
+  <script>
+    var SCITTLE_NREPL_WEBSOCKET_PORT = 9999;
+  </script>
+  <script src="/scittle/scittle.nrepl.js"></script>
+
+  <!-- 4. 加载你的 ClojureScript 应用代码 -->
+  <!-- Scittle 会自动解释执行 type="application/x-scittle" 的脚本 -->
+  <script type="application/x-scittle" src="/src/main.cljs"></script>
+
+</body>
 </html>

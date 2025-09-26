@@ -48,13 +48,7 @@ clj꞉user꞉> 
 ; "#error {:message \"Could not find namespace: cljs.repl.\", :data {:type :sci/error, :line 1, :column 1, :message \"Could not find namespace: cljs.repl.\", :sci.impl/callstack #object[cljs.core.Volatile {:val ({:line 1, :column 1, :ns #object[Rs user], :file nil, :sci.impl/f-meta nil} {:line 1, :column 1, :ns #object[Rs user], :file nil, :sci.impl/f-meta nil})}], :file nil}, :cause #object[Error Error: Could not find namespace: cljs.repl.]}"
 "Please see https://calva.io/output/#about-stdout-in-the-repl-window
 about why stdout printed to this file is prepended with `;` to be line comments."
-cljs꞉user꞉> (js/global)
-; "#error {:message \"Function.prototype.apply was called on undefined, which is a undefined and not a function\", :data {:type :sci/error, :line 1, :column 1, :message \"Function.prototype.apply was called on undefined, which is a undefined and not a function\", :sci.impl/callstack #object[cljs.core.Volatile {:val ({:line 1, :column 1, :ns #object[Rs user], :file nil, :sci.impl/f-meta {:sci.impl.analyzer/static-access true}} {:line 1, :column 1, :ns #object[Rs user], :file nil, :sci.impl/f-meta {:sci.impl.analyzer/static-access true}})}], :file nil}, :cause #object[TypeError TypeError: Function.prototype.apply was called on undefined, which is a undefined and not a function]}"
-cljs꞉user꞉> (js/window)
-; "#error {:message \"Function.prototype.apply was called on #<Window>, which is an object and not a function\", :data {:type :sci/error, :line 1, :column 1, :message \"Function.prototype.apply was called on #<Window>, which is an object and not a function\", :sci.impl/callstack #object[cljs.core.Volatile {:val ({:line 1, :column 1, :ns #object[Rs user], :file nil, :sci.impl/f-meta {:sci.impl.analyzer/static-access true}} {:line 1, :column 1, :ns #object[Rs user], :file nil, :sci.impl/f-meta {:sci.impl.analyzer/static-access true}})}], :file nil}, :cause #object[TypeError TypeError: Function.prototype.apply was called on #<Window>, which is an object and not a function]}"
-cljs꞉user꞉> (+ 1 2)
-3
 cljs꞉user꞉> 
-; nREPL connection failed: Error: read ECONNRESET
-; Failed connecting.
-; nREPL Connection was closed
+(print "hello1")
+nil
+cljs꞉user꞉> 

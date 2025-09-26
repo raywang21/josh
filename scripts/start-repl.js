@@ -25,9 +25,18 @@ const nbbArgs = [joshCljsPath];
 console.log(`Executing: ${nbbCommand} ${nbbArgs.join(' ')}`);
 
 const nbbProcess = spawn(nbbCommand, nbbArgs, {
-    stdio: 'inherit', // Pipe stdin, stdout, stderr
-    cwd: cwd(),       // Ensure it runs in the project's root directory
-    shell: true       // Use shell for .cmd files on Windows
+    stdio: 'pipe', // Change to 'pipe' to have more control
+    cwd: cwd(),
+    shell: true,
+    detached: false // Ensure the child process is tied to this script
+});
+
+// Pipe stdout and stderr from nbb process to this process's stdout/stderr
+nbbProcess.stdout.on('data', (data) => {
+    console.log(data.toString());
+});
+nbbProcess.stderr.on('data', (data) => {
+    console.error(data.toString());
 });
 
 nbbProcess.on('error', (error) => {

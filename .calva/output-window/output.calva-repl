@@ -121,3 +121,6 @@ cljs꞉user꞉> 
 (print "hello5")
 nil
 cljs꞉user꞉> 
+; nREPL connection failed: Error: read ECONNRESET
+; Failed connecting.
+; nREPL Connection was closed
